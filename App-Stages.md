@@ -5,8 +5,9 @@ For example, if I want to show hide spinner **and** show terminal **and** hide t
 ```js
 dispatch(setAppStage(EAppStages.GAME_IN_PROGRESS));
 // instead of
-dispatch(setAppStage(EAppStages.GAME_IN_PROGRESS));
-dispatch(setAppStage(EAppStages.GAME_IN_PROGRESS));
+dispatch(hideSpinner());
+dispatch(showTerminal());
+dispatch(hideMenu());
 ```
 
 ## 1. App start
