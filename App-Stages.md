@@ -5,6 +5,7 @@ I use app stages to group visibility modes of the UI.
 For example, if I want to hide spinner **and** show terminal **and** hide the menu (if menu opened):
 ```js
 dispatch(setAppStage(EAppStages.GAME_IN_PROGRESS));
+
 // instead of
 dispatch(hideSpinner());
 dispatch(showTerminal());
