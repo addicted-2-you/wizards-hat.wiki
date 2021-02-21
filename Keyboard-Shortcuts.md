@@ -5,7 +5,7 @@
 ### Terminal
 
 - If the Terminal is open and focused, `Esc` will close the Terminal;
-- If Menu is closed ``Ctrl + &#96;`` will toggle Terminal (set focus on open);
+- If Menu is closed ``Ctrl + <code>&#96;</code>`` will toggle Terminal (set focus on open);
 
 ### Menu
 
